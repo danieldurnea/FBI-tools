@@ -491,3 +491,7 @@ https://github.com/Invoke-IR/PowerForensics
 ### Face Recognition
 The World's simplest facial recognition api for python and the command line
 https://github.com/ageitgey/face_recognition
+
+### Hudson Rock
+Check if a specific username, email address, or domain was compromised in a global Infostealer malware campaign
+https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
