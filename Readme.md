@@ -126,6 +126,10 @@ https://github.com/MetaOSINT/MetaOSINT.github.io
 This repository contains a curated list of open source intelligence tools and resources focused on geolocation and chronolocation. A bookmark version of the most recent iteration of the following recourses is also available.
 https://github.com/cartographia/geospatial-intelligence-library
 
+### Geoinfer
+Geolocate and geo-estimate images without metadata, using AI-powered visual analysis to infer where a photo was taken.
+https://app.geoinfer.com
+
 ### Protintelligence is a Python script for the Cyber Community. It also uses NeutrOSINT made by Kr0wZ. Will help you get info on Protonmail accounts and users, ProtonVPN IP adresses, ProtonMail users' PGP Keys, Digital Footprints left by the ProtonMail user on the Clear and Dark Web
 https://github.com/C3n7ral051nt4g3ncy/Prot1ntelligence
 
