@@ -40,10 +40,6 @@ https://github.com/HackUnderway/UsernameSearchOSINT
 ### OSINTk.o is a customized Kali Linux-based ISO image with pre-installed packages and scripts
 https://github.com/LinaYorda/OSINTko
 
-### 𝐎𝐬𝐢𝐧𝐭𝐍𝐮𝐦 👨🏽‍💻
-Tool to make OSINT to phone numbers with the help of APILayer, using its api together with Number Verification API. 🕵🏽‍♂️
-👁 https://github.com/HackUnderway/OsintNum
-
 ### CyberPunkOS is a virtual machine that incorporates several tools for Open Source Intelligence (OSINT) to dismantle Fake News
 https://github.com/cyberpunkOS/CyberPunkOS
 
@@ -84,9 +80,6 @@ https://app.netlas.io/asd/
 
 ### Tools and packages that are used for countering forensic activities, including encryption, steganography, and anything that modify attributes.
 https://github.com/shadawck/awesome-anti-forensic
-
-### OSINT Toolkit is a full-stack web application designed to assist security analysts in their work
-https://github.com/dev-lu/osint_toolkit
 
 ### imago-forensics 🕵️
 Imago is a python tool that extract digital evidences from images recursively. This tool is useful throughout a digital forensic investigation.
@@ -168,9 +161,6 @@ https://github.com/blacklanternsecurity/bbot
 
 ### Citizen Intelligence Agency, open-source intelligence (OSINT) project
 https://github.com/Hack23/cia
-
-### This toolkit aims to help forensicators perform different kinds of acquisitions on iOS devices
-https://github.com/jfarley248/MEAT
 
 ### Simple Imager has been created for performing live acquisition of Windows based systems in a forensically sound manner 
 https://github.com/QXJ6YW4/SimpleImager
@@ -274,9 +264,6 @@ Easy-to-use live forensics toolbox for Linux endpoints. : https://github.com/int
 
 ### DaProfiler
 DaProfiler allows you to get emails, social medias, adresses, works and more on your target using web scraping and google dorking techniques, based in France Only. The particularity of this program is its ability to find your target's e-mail adresses.: https://github.com/daprofiler/DaProfiler
-
-### Collection OSINT resources and tools
-So what is this all about? Yep, its an OSINT blog and a collection of OSINT resources and tools.: https://github.com/OhShINT/ohshint.gitbook.io
 
 ### Tools and techniques related with Cloud Osint
 A repository with information related to differnet resources, tools and techniques related with Cloud OSINT. : https://github.com/7WaySecurity/cloud_osint
@@ -394,9 +381,6 @@ https://github.com/woj-ciech/kupa3
 
 ### Abuse Insight
 To extract the usernames attempted by a compromised host. This information is obtained from Abuse IP DB, reports' comments. : https://github.com/west-wind/abuse-insights
-
-### Octosuite
-Advanced Github OSINT Framework : https://github.com/rly0nheart/octosuite
 
 ### Kamerka Gui
 Ultimate Internet of Things/Industrial Control Systems reconnaissance tool.
