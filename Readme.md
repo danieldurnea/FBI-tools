@@ -175,6 +175,10 @@ https://github.com/QXJ6YW4/SimpleImager
 ### Autoexif want to remove sensitive data from photos or even view it? use autoexif to easily help you do that no more remembering syntaxs, -note: this is now merged into snd and phisherprice
 https://github.com/SirCryptic/autoexif
 
+### Metadata Remover
+Free browser-based tool to inspect and remove metadata from images.
+https://metadataremover.ai/metadata-viewer
+
 ### Sabonis, a Digital Forensics and Incident Response pivoting tool
 https://github.com/thedfirofficer/sabonis
 
