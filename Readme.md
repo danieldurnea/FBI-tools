@@ -21,6 +21,10 @@ https://github.com/yogeshojha/rengine
 ### 🕵️‍♂️ All-in-one OSINT tool for analysing any website
 https://github.com/Lissy93/web-check
 
+### IPWhois Geolocation MCP
+### Free zero-key MCP server for IP geolocation, ASN, ISP, and timezone OSINT lookups
+https://github.com/theluckystrike/ipwhois-ip-geolocation-mcp
+
 ### Osint_toolkit
 ### A full stack web application that combines many tools and services for security analysts into a single tool.
 https://github.com/dev-lu/osint_toolkit
