@@ -25,6 +25,10 @@ https://github.com/Lissy93/web-check
 ### A full stack web application that combines many tools and services for security analysts into a single tool.
 https://github.com/dev-lu/osint_toolkit
 
+### UserSearch
+Username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid. Treat matches as investigative leads to corroborate.
+https://usersearch.com/
+
 ### UsernameSearchOSINT
 ### Tool made in Flask to search for users on different platforms, to make OSINT. 🕵🏽‍♂️
 https://github.com/HackUnderway/UsernameSearchOSINT
